@@ -1,0 +1,41 @@
+.tracking-container {
+  padding: 40px;
+}
+
+.tracking-container h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.tracking-container h2 {
+  color: #d1d5db;
+  margin-bottom: 40px;
+}
+
+.tracking-status {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.track-step {
+  padding: 14px 24px;
+
+  border-radius: 12px;
+
+  background: #1f2937;
+
+  color: #9ca3af;
+
+  border: 1px solid #374151;
+
+  font-weight: 700;
+}
+
+.track-step.active {
+  background: #ea580c;
+
+  color: white;
+
+  border-color: #ea580c;
+}
